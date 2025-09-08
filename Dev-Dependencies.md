@@ -1,0 +1,14 @@
+### Golang
+Golang is the programming language that powers our backend. The backend receives requests from the frontend and performs the actual work behind making accounts, logging in, rating places, and liking posts. This work often involves interacting with the database.
+
+Download version 1.24.
+
+### Node.js
+Node is a runtime, ecosystem, and package manager (via npm) for JavaScript applications. Our mobile frontend is built in TypeScript using React Native. TypeScript transpiles to JavaScript, which the React Native platform uses to construct two distinct programs (an Android one in Java and an Apple one in Swift).
+
+Download version 24.
+
+### Docker
+Docker is a platform for developing and running containerized applications. Containerized applications help ensure consistency in different execution environments. Our PostgreSQL database instance is run from a container using Docker. This way, the database behaves similarly on every computer, whether it's a developer's laptop or a production server.
+
+Download version 28.
