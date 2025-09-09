@@ -12,3 +12,6 @@ Download version 24.
 Docker is a platform for developing and running containerized applications. Containerized applications help ensure consistency in different execution environments. Our PostgreSQL database instance is run from a container using Docker. This way, the database behaves similarly on every computer, whether it's a developer's laptop or a production server.
 
 Download version 28.
+
+## Emulators
+For frontend development, you may want to download an Android Studio or a macOS Simulator emulator. You can also use your real phone using the Expo QR code.
