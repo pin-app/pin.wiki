@@ -13,5 +13,5 @@ Docker is a platform for developing and running containerized applications. Cont
 
 Download version 28.
 
-## Emulators
+### Emulators
 For frontend development, you may want to download an Android Studio or a macOS Simulator emulator. You can also use your real phone using the Expo QR code.
